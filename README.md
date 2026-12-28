@@ -1,3 +1,5 @@
+> **Nota:** proyecto de curso completado, ya no se mantiene. Se conserva como referencia.
+
 --------------------------------------------------
 | Historial de eventos en eCommerce de cosmética |
 --------------------------------------------------
